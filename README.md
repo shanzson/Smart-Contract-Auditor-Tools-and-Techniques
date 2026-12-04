@@ -194,6 +194,7 @@ https://www.mamoru.ai/)
 * [Smart contract Audit Checklist](https://github.com/tamjid0x01/SmartContracts-audit-checklist)
 * [Solodit audit checklist](https://solodit.xyz/checklist)
 * [Upgradeable smart contract audit checklist](https://twitter.com/pashovkrum/status/1699407698750578765/photo/1)
+* [Solidity upgrade approval record](https://neatkitlab.com/upgrade-review.md) - A free, copyable Markdown template for documenting both build references, evidence, owners, and the approval decision in a release issue.
 * [Smart Contract Security Verification Standard (SCSVS)](https://github.com/ComposableSecurity/SCSVS)
 * [Top 10 Hacking Techniques of 2022- by Openzeppelin](https://www.openzeppelin.com/security-audits/top-hacking-techniques-2022)
 * [Question until it crashes- by Tincho](https://blog.theredguild.org/question-until-it-crashes/)

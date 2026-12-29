@@ -35,6 +35,7 @@
 * [Damn Vulnerable AI Platform for Agentic Security](https://github.com/sonuoffsec/DVAP)
 * [LLM security for AI agents](https://github.com/GURPREETKAURJETHRA/LLM-SECURITY)
 * [Awesome LLM Security - by Corca AI](https://github.com/corca-ai/awesome-llm-security)
+* [MCP Server Security Checklist and AI Agent Testing Guide - by Hackerbane](https://hackerbane.com/research/mcp-server-security-checklist)
 
 ## Miscellaneous Tools
 * [Cyfrin Solodit - Smart contract security research](https://solodit.xyz)
